@@ -1,0 +1,68 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.env
+.venv/
+venv/
+ENV/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+*.out
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Docker
+# =========================
+# Do NOT ignore Dockerfiles or docker-compose.yml
+docker-compose.override.yml
+
+# =========================
+# Kafka / Runtime data
+# =========================
+kafka-data/
+data/
+tmp/
+
+# =========================
+# Test / Coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# Build artifacts
+# =========================
+dist/
+build/
+
+# =========================
+# Secrets
+# =========================
+*.pem
+*.key
+*.crt
+secrets/
